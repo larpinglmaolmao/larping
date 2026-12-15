@@ -1,204 +1,204 @@
 {
-  "last_run": "2026-12-14T06:18:10.136684+00:00",
+  "last_run": "2026-12-15T04:54:38.565594+00:00",
   "symbols": {
     "AAVE": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ADA": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ALGO": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "APT": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ARB": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ATOM": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "AVAX": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "AXS": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "BCH": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "BONK": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "CHZ": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "COMP": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "CRV": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "DASH": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "DOGE": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "DOT": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "ENA": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ETC": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "ETH": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "FIL": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "GRT": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "HBAR": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ICP": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "IMX": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "INJ": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "JTO": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "LDO": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "LINK": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "LTC": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "MANA": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "NEAR": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ONDO": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "OP": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "PEPE": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "PYTH": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
-    },
-    "QNT": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
+    "QNT": {
+      "bar": 1797292800000,
+      "status": "NEUTRAL"
+    },
     "SAND": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "SEI": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "SHIB": {
-      "bar": 1797206400000,
-      "status": "NEUTRAL"
+      "bar": 1797292800000,
+      "status": "HOT"
     },
     "SNX": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "SOL": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "STX": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "SUI": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "TIA": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "HOT"
     },
     "UNI": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "VET": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "XLM": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "XRP": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "XTZ": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     },
     "ZEC": {
-      "bar": 1797206400000,
+      "bar": 1797292800000,
       "status": "NEUTRAL"
     }
   }
