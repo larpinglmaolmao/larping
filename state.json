@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-31T05:59:04.176012+00:00",
+  "last_run": "2026-12-31T16:14:58.103895+00:00",
   "symbols": {
     "AAVE": {
       "bar": 1798675200000,
-      "status": "NEUTRAL"
+      "status": "COILING"
     },
     "ADA": {
       "bar": 1798675200000,
@@ -11,11 +11,11 @@
     },
     "ALGO": {
       "bar": 1798675200000,
-      "status": "HOT"
+      "status": "NEUTRAL"
     },
     "APT": {
       "bar": 1798675200000,
-      "status": "COILING"
+      "status": "NEUTRAL"
     },
     "ARB": {
       "bar": 1798675200000,
@@ -107,7 +107,7 @@
     },
     "LDO": {
       "bar": 1798675200000,
-      "status": "NEUTRAL"
+      "status": "COILING"
     },
     "LINK": {
       "bar": 1798675200000,
